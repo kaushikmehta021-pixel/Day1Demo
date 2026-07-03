@@ -1,16 +1,16 @@
 [submodule "backend"]
 	path = backend
-	url = https://github.com/kaushikmehta021-pixel/ai-sdlc-sdi.git
+	url = https://github.com/kaushikmehta021-pixel/Day1Demo.git
 	branch = backend
 [submodule "frontend"]
 	path = frontend
-	url = https://github.com/kaushikmehta021-pixel/ai-sdlc-sdi.git
+	url = https://github.com/kaushikmehta021-pixel/Day1Demo.git
 	branch = frontend
 [submodule "cli"]
 	path = cli
-	url = https://github.com/kaushikmehta021-pixel/ai-sdlc-sdi.git
+	url = https://github.com/kaushikmehta021-pixel/Day1Demo.git
 	branch = cli
 [submodule "bundle"]
 	path = bundle
-	url = https://github.com/kaushikmehta021-pixel/ai-sdlc-sdi.git
+	url = https://github.com/kaushikmehta021-pixel/Day1Demo.git
 	branch = bundle
